@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f4f4f4;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.container {
+  margin-top: 80px;
+}
+
+.profile {
+  width: 120px;
+  border-radius: 50%;
+}
+
+h1 {
+  margin: 10px 0;
+}
+
+.links a {
+  display: block;
+  margin: 10px auto;
+  width: 200px;
+  padding: 10px;
+  background: white;
+  border-radius: 10px;
+  text-decoration: none;
+  color: black;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.links a:hover {
+  background: #ddd;
+}
+
+/* Dark mode */
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark .links a {
+  background: #1e1e1e;
+  color: white;
+}
